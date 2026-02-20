@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leap Year Checker</title>
+
+    <!-- tailwind css & daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- lora font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+
+    <!-- icons -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+
+    <style>
+        * {
+            font-family: "Lora", serif;
+        }
+
+        .text-load::after {
+            content: "L";
+            animation: 2s loader infinite linear;
+        }
+
+        @keyframes loader {
+            0% {
+                content: "L";
+            }
+
+            10% {
+                content: "Le";
+            }
+
+            25% {
+                content: "Lea";
+            }
+
+            40% {
+                content: "Leap";
+            }
+
+            50% {
+                content: "Leap ";
+            }
+
+            60% {
+                content: "Leap Y";
+            }
+
+            70% {
+                content: "Leap Ye";
+            }
+
+            85% {
+                content: "Leap Yea";
+            }
+
+            100% {
+                content: "Leap Year";
+            }
+
+        }
+    </style>
+</head>
+
+<body class="bg-[#000000d3] py-12 flex flex-col items-center h-[900px] justify-center">
+    <!-- leap year section -->
+    <section class="  ">
+
+        <div class="">
+
+            <fieldset class="fieldset bg-base-200 border-base-300 rounded-2xl w-xs border p-4">
+                <h5 class="text-center font-extralight">Developer Rashed</h5>
+                <h2 class="text-4xl font-extrabold text-center mt-8 text-orange-600">CALCULATE</h2>
+
+                <div
+                    class="text-load text-lg text-center font-bold bg-linear-[20deg,green] bg-clip-text text-transparent mb-8">
+                </div>
+
+                <label class="label text-xl font-bold">Leap Year checker</label>
+                <input id="year-input" type="text" class="input rounded-full bg-gray-200 border-none"
+                    placeholder="year to check " />
+
+                <button id="leap-btn" class="btn btn-neutral mt-4 bg-secondary border-none">Calculate</button>
+            </fieldset>
+        </div>
+        <div id="result-fild" class="fieldset bg-base-100 px-1 rounded-xl w-xs  mt-8 text-center hidden">
+            <button class="py-3 font-bold text-white text-lg bg-primary border-none rounded-lg"> Calculation results
+            </button>
+            
+        </div>
+    </section>
+
+    <script src="js/leap.js"></script>
+</body>
+
+</html>
